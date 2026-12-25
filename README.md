@@ -49,7 +49,7 @@ Para una actualización automática, el pipeline tiene que generar el JSON conso
 ## Archivos
 
 - `index.html`: login, descifrado y tablero.
-- `data.enc.json`: snapshot cifrado (no se versiona en este cambio; se genera antes de publicar).
+- `data.enc.json`: snapshot cifrado de KPIs. El JSON en claro no se publica.
 - `scripts/encrypt-data.mjs`: cifrado sin dependencias.
 - `scripts/test-crypto.mjs`: round-trip, compatibilidad con WebCrypto e higiene del HTML.
 - `robots.txt`: `Disallow: /`.
